@@ -1,0 +1,18 @@
+
+<resources>
+    <string name="app_name">Meter Records</string>
+    <string name="titulo_listado">Measurement records</string>
+    <string name="titulo_formulario">Meter registration</string>
+    <string name="agua">Water</string>
+    <string name="luz">Electricity</string>
+    <string name="gas">Gas</string>
+    <string name="lectura">Meter reading</string>
+    <string name="fecha">Date</string>
+    <string name="tipo_medidor">Meter type</string>
+    <string name="registrar">Save measurement</string>
+    <string name="agregar">Add measurement</string>
+    <string name="volver">Back</string>
+    <string name="sin_registros">No measurements recorded</string>
+    <string name="datos_invalidos">Enter valid data</string>
+    <string name="formato_fecha">YYYY-MM-DD</string>
+</resources>
